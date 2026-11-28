@@ -490,7 +490,7 @@ function drawTitle() {
   ctx.font = `700 20px CSP, "Courier New", monospace`; ctx.textAlign = "center"; ctx.textBaseline = "top";
   ctx.fillStyle = "#3e2a28"; ctx.fillText(CFG.title, W / 2, 36); ctx.fillStyle = "#f6f0e2"; ctx.fillText(CFG.title, W / 2, 34);
   text("till · plant · water · harvest · ship", W / 2, 62, { align: "center", color: "#f0ce70" });
-  text(touch ? "pad: walk · A: use · B: next tool" : "방향키/WASD: 이동 · Space: 도구 사용 · 1–5: 도구 선택", W / 2, 80, { align: "center",size: 8 });
+  text(touch ? "pad: walk · A: use · B: next tool" : "방향키/WASD: 이동 · Space: 도구 사용 · 1–5: 도구 선택", W / 2, 80, { align: "center",size: 6 });
   text(touch ? "화면을 터치해 시작" : (st.day > 1 ? "Space: 이어하기 · N: 새 농장" : "Space를 눌러 시작"), W / 2, 98, { align: "center", color: "#cfe3b8" });
   drawFullButton("Full Cozy Farm: 10 crops, animals ↗");
   text("free assets: Cozy Farm Lite by Bramble & Byte", W / 2, 154, { align: "center", color: "#cfe3b8" });
